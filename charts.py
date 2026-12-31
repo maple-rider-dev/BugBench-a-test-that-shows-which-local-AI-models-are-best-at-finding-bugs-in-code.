@@ -9,7 +9,7 @@ from matplotlib.patches import Patch, Rectangle  # noqa: E402
 THEMES = {
     "light": {"surface": "#ffffff", "ink": "#191919", "muted": "#666666",
               "colors": ["#257de0", "#f47230", "#00b894", "#f2a600"]},
-    "dark": {"surface": "#191919", "ink": "#efefef", "muted": "#9c9c9c",
+    "dark": {"surface": "#0d1117", "ink": "#efefef", "muted": "#9c9c9c",
              "colors": ["#338ced", "#e76624", "#00a888", "#d28e05"]},
 }
 GROUPS = ["Correct", "Wrong line or false alarm", "Missed bug", "Invalid or timeout"]
