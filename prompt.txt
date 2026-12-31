@@ -1,0 +1,15 @@
+You are reviewing a Python snippet. The docstrings describe the intended behaviour.
+The snippet contains either exactly one bug or no bug at all.
+A bug is code that gives a wrong result or fails for input the docstrings allow.
+Style, naming, missing features and performance are not bugs.
+
+Each line starts with its line number and a vertical bar. These are not part of the code.
+
+Reply with one JSON object and nothing else. Use these four keys:
+"has_bug": true or false
+"line": the number of the line with the bug, or null if there is no bug
+"bug_type": a short name for the kind of bug, or null if there is no bug
+"reason": one sentence that explains your answer
+
+Snippet:
+{code}

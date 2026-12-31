@@ -1,0 +1,22 @@
+{
+  "s01": [{"line": 9, "replacement": ["    for start in range(len(values) - size + 1):"]}],
+  "s02": [{"line": 7, "replacement": ["def collect_tags(lines, tags=None):"]}, {"line": 9, "replacement": ["    tags = {} if tags is None else tags", "    for line in lines:"]}],
+  "s04": [{"line": 3, "replacement": ["    return year % 4 == 0 and (year % 100 != 0 or year % 400 == 0)"]}],
+  "s05": [{"line": 13, "replacement": ["    for session in list(sessions):"]}],
+  "s07": [{"line": 5, "replacement": ["        scalers.append(lambda value, factor=factor: value * factor)"]}],
+  "s08": [{"line": 10, "replacement": ["    settings = {**DEFAULTS, \"editor\": dict(DEFAULTS[\"editor\"]), \"plugins\": list(DEFAULTS[\"plugins\"])}"]}],
+  "s10": [{"line": 10, "replacement": ["            high = middle"]}],
+  "s12": [{"line": 7, "replacement": ["    values = list(values)", "    total = sum(values)"]}],
+  "s13": [{"line": 5, "replacement": ["    return float(sum(scores) / len(scores))"]}],
+  "s15": [{"line": 9, "replacement": ["            merged[-1][1] = max(merged[-1][1], end)"]}],
+  "s16": [{"line": 11, "replacement": ["        if account.role == role:"]}],
+  "s18": [{"line": 9, "replacement": ["    return sorted(versions, key=lambda v: [int(p) for p in v.split(\".\")], reverse=True)"]}],
+  "s19": [{"line": 12, "replacement": ["    return total"]}],
+  "s21": [{"line": 11, "replacement": ["    return config.get(name, DEFAULT_LIMITS[name])"]}],
+  "s23": [{"line": 7, "replacement": ["        self.customer = customer", "        self.items = []"]}],
+  "s24": [{"line": 11, "replacement": ["        if index < extra:"]}],
+  "s26": [{"line": 23, "replacement": ["            self._entries.popitem(last=False)"]}],
+  "s27": [{"line": 12, "replacement": ["    if path != root and not path.startswith(root + \"/\"):"]}],
+  "s28": [{"line": 7, "replacement": ["    return elapsed.total_seconds() / 3600"]}],
+  "s30": [{"line": 11, "replacement": ["            results.append(list(chosen))"]}]
+}
