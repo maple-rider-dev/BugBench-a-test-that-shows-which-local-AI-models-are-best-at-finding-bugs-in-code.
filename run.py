@@ -28,7 +28,7 @@ OPTIONS = {
     "presence_penalty": 0.0,
     "frequency_penalty": 0.0,
     "num_ctx": 4096,
-    "num_predict": 512,
+    "num_predict": 1024,
 }
 THINK = False
 
