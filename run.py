@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 RAW = ROOT / "results" / "raw"
 INFO = ROOT / "results" / "run_info.json"
-DEFAULT_MODELS = ["qwen2.5-coder:7b", "qwen3.5:4b", "phi4-mini:3.8b", "llama3.2:3b"]
+DEFAULT_MODELS = ["gemma4:e4b-q4_K_M-local", "qwen3.5:4b", "qwen2.5-coder:3b", "llama3.2:3b"]
 
 # Sent with every request, so defaults stored inside a model do not apply.
 OPTIONS = {
